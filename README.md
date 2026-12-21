@@ -1,5 +1,7 @@
 # openclaw-mac-mini-server
 
+[Русская версия](README.ru.md)
+
 **Run OpenClaw 24/7 on a Mac mini without silent overnight outages.**
 
 ```bash
